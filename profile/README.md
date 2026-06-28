@@ -27,8 +27,8 @@ Codyssey builds **Argus** — a suite of open-source packages that give Laravel 
 
 | Package | Repo | Packagist |
 |---------|------|-----------|
-| Core | [codysseydev/argus](https://github.com/codysseydev/argus) | `codysseydev/argus` |
-| API | [codysseydev/argus-api](https://github.com/codysseydev/argus-api) | `codysseydev/argus-api` |
+| Core | [codysseydev/argus](https://github.com/codysseydev/argus) | [![Packagist Version](https://img.shields.io/packagist/v/codysseydev/argus)](https://packagist.org/packages/codysseydev/argus) |
+| API | [codysseydev/argus-api](https://github.com/codysseydev/argus-api) | [![Packagist Version](https://img.shields.io/packagist/v/codysseydev/argus-api)](https://packagist.org/packages/codysseydev/argus-api) |
 | UI | [codysseydev/argus-ui](https://github.com/codysseydev/argus-ui) | — (build from source) |
 
 ## Get started
@@ -41,7 +41,7 @@ php artisan vendor:publish --tag=argus-migrations
 php artisan migrate
 ```
 
-See the [core README](https://github.com/codysseydev/argus#readme) for driver configuration (Postgres, MySQL, Redis buffer) and alerting setup.
+On Packagist: [packagist.org/packages/codysseydev/argus](https://packagist.org/packages/codysseydev/argus). See the [core README](https://github.com/codysseydev/argus#readme) for driver configuration (Postgres, MySQL, Redis buffer) and alerting setup.
 
 ### API layer (optional)
 
@@ -50,7 +50,7 @@ composer require codysseydev/argus-api
 php artisan vendor:publish --tag=argus-api-config
 ```
 
-Requires `codysseydev/argus`. See the [api README](https://github.com/codysseydev/argus-api#readme) for route registration and authentication.
+On Packagist: [packagist.org/packages/codysseydev/argus-api](https://packagist.org/packages/codysseydev/argus-api). Requires `codysseydev/argus`. See the [api README](https://github.com/codysseydev/argus-api#readme) for route registration and authentication.
 
 ### Dashboard UI (optional)
 
