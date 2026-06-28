@@ -1,0 +1,77 @@
+name: Bug Report
+description: Report a bug in one of the Argus packages.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing: search open issues to avoid duplicates. Include as much detail as possible.
+
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      description: Which Argus package does this bug affect?
+      options:
+        - argus (core — codysseydev/argus)
+        - argus-api (codysseydev/argus-api)
+        - argus-ui (codysseydev/argus-ui)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "Package version (e.g. 1.2.0). Run `composer show codysseydev/argus` for PHP packages."
+      placeholder: "1.2.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps that reliably trigger the bug.
+      placeholder: |
+        1. Configure argus with the MySQL driver.
+        2. Dispatch a job with ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happens instead? Include full stack traces and error messages.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: |
+        PHP version, Laravel version, database driver (for argus/argus-api), browser/Node version (for argus-ui).
+      placeholder: |
+        PHP: 8.3.x
+        Laravel: 11.x
+        argus driver: mysql
+        OS: Ubuntu 22.04
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Relevant config, logs, screenshots, or a link to a minimal reproduction repo.

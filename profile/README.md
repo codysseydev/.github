@@ -1,0 +1,70 @@
+# Codyssey
+
+Codyssey builds **Argus** — a suite of open-source packages that give Laravel applications visibility into their queued job lifecycle.
+
+## The Argus suite
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│  argus (core)                                               │
+│  Records every queued job: dispatched → started → done.    │
+│  Postgres and MySQL storage backends, Redis write buffer,   │
+│  alerting rules, saved searches.                            │
+└──────────────────────────┬──────────────────────────────────┘
+                           │ query service
+          ┌────────────────▼────────────────┐
+          │  argus-api                       │
+          │  JSON HTTP API layer over the    │
+          │  core query service.             │
+          └────────────────┬────────────────┘
+                           │ HTTP
+          ┌────────────────▼────────────────┐
+          │  argus-ui                        │
+          │  React + TypeScript dashboard    │
+          │  SPA. Build from source.         │
+          └─────────────────────────────────┘
+```
+
+| Package | Repo | Packagist |
+|---------|------|-----------|
+| Core | [codysseydev/argus](https://github.com/codysseydev/argus) | `codysseydev/argus` |
+| API | [codysseydev/argus-api](https://github.com/codysseydev/argus-api) | `codysseydev/argus-api` |
+| UI | [codysseydev/argus-ui](https://github.com/codysseydev/argus-ui) | — (build from source) |
+
+## Get started
+
+### Core (required)
+
+```bash
+composer require codysseydev/argus
+php artisan vendor:publish --tag=argus-migrations
+php artisan migrate
+```
+
+See the [core README](https://github.com/codysseydev/argus#readme) for driver configuration (Postgres, MySQL, Redis buffer) and alerting setup.
+
+### API layer (optional)
+
+```bash
+composer require codysseydev/argus-api
+php artisan vendor:publish --tag=argus-api-config
+```
+
+Requires `codysseydev/argus`. See the [api README](https://github.com/codysseydev/argus-api#readme) for route registration and authentication.
+
+### Dashboard UI (optional)
+
+The UI is source-only — there is no npm package.
+
+```bash
+git clone https://github.com/codysseydev/argus-ui
+cd argus-ui
+npm install
+npm run build
+```
+
+Point the built `dist/` at a web server or integrate it into your Laravel public path. See the [ui README](https://github.com/codysseydev/argus-ui#readme) for environment variables and API base URL configuration.
+
+## License
+
+MIT. Maintained by [Davor Minchorov](https://github.com/davorminchorov).
