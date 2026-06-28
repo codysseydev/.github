@@ -41,7 +41,7 @@ php artisan vendor:publish --tag=argus-migrations
 php artisan migrate
 ```
 
-On Packagist: [packagist.org/packages/codysseydev/argus](https://packagist.org/packages/codysseydev/argus). See the [core README](https://github.com/codysseydev/argus#readme) for driver configuration (Postgres, MySQL, Redis buffer) and alerting setup.
+On Packagist: [packagist.org/packages/codysseydev/argus](https://packagist.org/packages/codysseydev/argus). See the [core README](https://github.com/codysseydev/argus#readme) and the [docs](https://github.com/codysseydev/argus/tree/main/docs) ([configuration](https://github.com/codysseydev/argus/blob/main/docs/configuration.md), [usage](https://github.com/codysseydev/argus/blob/main/docs/usage.md)) for driver configuration (Postgres, MySQL, Redis buffer) and alerting setup.
 
 ### API layer (optional)
 
@@ -50,7 +50,7 @@ composer require codysseydev/argus-api
 php artisan vendor:publish --tag=argus-api-config
 ```
 
-On Packagist: [packagist.org/packages/codysseydev/argus-api](https://packagist.org/packages/codysseydev/argus-api). Requires `codysseydev/argus`. See the [api README](https://github.com/codysseydev/argus-api#readme) for route registration and authentication.
+On Packagist: [packagist.org/packages/codysseydev/argus-api](https://packagist.org/packages/codysseydev/argus-api). Requires `codysseydev/argus`. See the [api README](https://github.com/codysseydev/argus-api#readme) and the [docs](https://github.com/codysseydev/argus-api/tree/main/docs) ([API reference](https://github.com/codysseydev/argus-api/blob/main/docs/api-reference.md), [configuration](https://github.com/codysseydev/argus-api/blob/main/docs/configuration.md), [authentication](https://github.com/codysseydev/argus-api/blob/main/docs/authentication.md)) for route registration and authentication.
 
 ### Dashboard UI (optional)
 
@@ -63,7 +63,7 @@ npm install
 npm run build
 ```
 
-Point the built `dist/` at a web server or integrate it into your Laravel public path. See the [ui README](https://github.com/codysseydev/argus-ui#readme) for environment variables and API base URL configuration.
+Point the built `dist/` at a web server or integrate it into your Laravel public path. See the [ui README](https://github.com/codysseydev/argus-ui#readme) and the [docs](https://github.com/codysseydev/argus-ui/tree/main/docs) ([configuration](https://github.com/codysseydev/argus-ui/blob/main/docs/configuration.md), [development](https://github.com/codysseydev/argus-ui/blob/main/docs/development.md), [deployment](https://github.com/codysseydev/argus-ui/blob/main/docs/deployment.md), [architecture](https://github.com/codysseydev/argus-ui/blob/main/docs/architecture.md)) for environment variables and API base URL configuration.
 
 ## License
 
